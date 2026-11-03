@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  <a href="https://quan-portfolio-ten.vercel.app"><img src="https://img.shields.io/badge/Portfolio-0F1110?style=for-the-badge&logo=vercel&logoColor=9BAD00" alt="Portfolio" /></a>
+  <a href="https://quantm.is-a.dev"><img src="https://img.shields.io/badge/Portfolio-0F1110?style=for-the-badge&logo=vercel&logoColor=9BAD00" alt="Portfolio" /></a>
   <a href="https://www.linkedin.com/in/qu%C3%A2n-tr%E1%BA%A7n-8b4249372/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="mailto:tranminhquan.acc@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
@@ -25,8 +25,8 @@ NOW BUILDING  →  business workflows · real-time event systems · practical pr
 <table>
   <tr>
     <td width="33%" valign="top">
-      <a href="https://quan-portfolio-ten.vercel.app/projects/fcr-customer-request-system">
-        <img src="https://quan-portfolio-ten.vercel.app/assets/fpt-telecom-team-02.jpg" alt="FPT Telecom team" />
+      <a href="https://quantm.is-a.dev/projects/fcr-customer-request-system">
+        <img src="https://quantm.is-a.dev/assets/fpt-telecom-team-02.jpg" alt="FPT Telecom team" />
       </a>
       <br /><br />
       <strong>FCR</strong><br />
@@ -34,8 +34,8 @@ NOW BUILDING  →  business workflows · real-time event systems · practical pr
       ASP.NET Core, React, Oracle SQL, Redis
     </td>
     <td width="33%" valign="top">
-      <a href="https://quan-portfolio-ten.vercel.app/projects/vds-ai-cctv-weighbridge">
-        <img src="https://quan-portfolio-ten.vercel.app/assets/itd-team.jpg" alt="ITD Solutions team" />
+      <a href="https://quantm.is-a.dev/projects/vds-ai-cctv-weighbridge">
+        <img src="https://quantm.is-a.dev/assets/itd-team.jpg" alt="ITD Solutions team" />
       </a>
       <br /><br />
       <strong>VDS / AI CCTV</strong><br />
@@ -43,8 +43,8 @@ NOW BUILDING  →  business workflows · real-time event systems · practical pr
       Event processing, SQL Server, Docker
     </td>
     <td width="33%" valign="top">
-      <a href="https://quan-portfolio-ten.vercel.app/projects/eigakan-movie-sharing-platform">
-        <img src="https://quan-portfolio-ten.vercel.app/assets/eigakan-team.jpg" alt="Eigakan project team" />
+      <a href="https://quantm.is-a.dev/projects/eigakan-movie-sharing-platform">
+        <img src="https://quantm.is-a.dev/assets/eigakan-team.jpg" alt="Eigakan project team" />
       </a>
       <br /><br />
       <strong>Eigakan</strong><br />
@@ -54,7 +54,12 @@ NOW BUILDING  →  business workflows · real-time event systems · practical pr
   </tr>
 </table>
 
-See the [full case studies](https://quan-portfolio-ten.vercel.app/projects) for project context, responsibilities, and gallery images.
+See the [full case studies](https://quantm.is-a.dev/projects) for project context, responsibilities, and gallery images.
+
+## Quan Dev Journal
+
+A personal technical journal using NestJS, Next.js, TypeScript and PostgreSQL. The project adapts Brocoders authentication, Karhdo reading layouts and Conduit article editing. Local verification passed five backend test groups against PostgreSQL and eight desktop/mobile browser cases, covering permissions, article workflows, stable slugs, migration rollback, safe Markdown and draft preservation after session expiry. Demo and source URLs are pending publication; no public release is claimed.
+
 ## Toolkit
 
 <div align="center">
