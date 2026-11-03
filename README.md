@@ -58,7 +58,7 @@ See the [full case studies](https://quantm.is-a.dev/projects) for project contex
 
 ## Quan Dev Journal
 
-A personal technical journal using NestJS, Next.js, TypeScript and PostgreSQL. The project adapts Brocoders authentication, Karhdo reading layouts and Conduit article editing. Local verification passed five backend test groups against PostgreSQL and eight desktop/mobile browser cases, covering permissions, article workflows, stable slugs, migration rollback, safe Markdown and draft preservation after session expiry. Demo and source URLs are pending publication; no public release is claimed.
+A personal technical journal using NestJS, Next.js, TypeScript and PostgreSQL. The project adapts Brocoders authentication, Karhdo reading layouts and Conduit article editing. Local verification passed five backend test groups against PostgreSQL and eight desktop/mobile browser cases, covering permissions, article workflows, stable slugs, migration rollback, safe Markdown and draft preservation after session expiry. [Source code and technical notes](https://github.com/micharel09/quan-dev-journal) are public; a live demo awaits deployment.
 
 ## Toolkit
 
