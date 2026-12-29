@@ -14,11 +14,11 @@
 
 ## About
 
-I am a Full-stack Developer who enjoys turning operational problems into clear, maintainable software. My work spans backend services, responsive interfaces, data flows, and deployment—so a feature can move from idea to production with context intact.
+I'm a full stack developer based in Ho Chi Minh City, Vietnam. I work primarily with C#, ASP.NET Core, React and TypeScript.
 
-```text
-NOW BUILDING  →  business workflows · real-time event systems · practical product delivery
-```
+During my internships, I worked on real-time incident alerts and packaged services with Docker at **ITD Solutions**, built customer request tracking tools at **FPT Telecom**, and developed C# backend features with Entity Framework at **FPT Software**.
+
+[Download my CV (PDF)](https://quantm.is-a.dev/assets/tran-minh-quan-cv.pdf) · [Read the project case studies](https://quantm.is-a.dev/projects)
 
 ## Selected work
 
@@ -31,7 +31,7 @@ NOW BUILDING  →  business workflows · real-time event systems · practical pr
       <br /><br />
       <strong>FCR</strong><br />
       <sub>FPT Telecom · Request management system</sub><br /><br />
-      ASP.NET Core, React, Oracle SQL, Redis
+      ASP.NET Core, React, TypeScript, Oracle SQL, Redis
     </td>
     <td width="33%" valign="top">
       <a href="https://quantm.is-a.dev/projects/vds-ai-cctv-weighbridge">
@@ -40,7 +40,7 @@ NOW BUILDING  →  business workflows · real-time event systems · practical pr
       <br /><br />
       <strong>VDS / AI CCTV</strong><br />
       <sub>ITD Solutions · Real-time alerting</sub><br /><br />
-      Event processing, SQL Server, Docker
+      C#, ASP.NET Core, SQL Server, Docker
     </td>
     <td width="33%" valign="top">
       <a href="https://quantm.is-a.dev/projects/eigakan-movie-sharing-platform">
@@ -49,16 +49,20 @@ NOW BUILDING  →  business workflows · real-time event systems · practical pr
       <br /><br />
       <strong>Eigakan</strong><br />
       <sub>Graduation project · Shared movie platform</sub><br /><br />
-      SignalR, AWS S3, BunnyCDN, Cloudinary
+      React, SignalR, PeerJS, Amazon S3<br />
+      <a href="https://github.com/micharel09/Eigakan-FE">Explore the watch party frontend</a>
     </td>
   </tr>
 </table>
 
-See the [full case studies](https://quantm.is-a.dev/projects) for project context, responsibilities, and gallery images.
+In [Eigakan's watch room](https://github.com/micharel09/Eigakan-FE/blob/main/src/pages/WatchTogether/WatchTogether.jsx), SignalR relays the host's play and pause commands. Each viewer's player checks its position against the host's to correct playback drift. PeerJS handles video calls during the movie.
 
 ## Quan Dev Journal
 
-A personal technical journal using NestJS, Next.js, TypeScript and PostgreSQL. The project adapts Brocoders authentication, Karhdo reading layouts and Conduit article editing. Local verification passed five backend test groups against PostgreSQL and eight desktop/mobile browser cases, covering permissions, article workflows, stable slugs, migration rollback, safe Markdown and draft preservation after session expiry. [Source code and technical notes](https://github.com/micharel09/quan-dev-journal) are public; a live demo awaits deployment.
+[Quan Dev Journal](https://github.com/micharel09/quan-dev-journal) is my personal publishing project built with Next.js, NestJS, TypeScript and PostgreSQL. I adapted authentication from Brocoders, the reading layout from Karhdo and article editing from Conduit.
+
+- The API checks JWTs and admin roles before allowing changes. [API tests](https://github.com/micharel09/quan-dev-journal/blob/main/backend/test/articles.e2e-spec.ts) cover access control, concurrent posts with identical titles and stable URLs after edits.
+- [Playwright tests](https://github.com/micharel09/quan-dev-journal/blob/main/frontend/playwright-tests/journal/journal.spec.ts) cover reading, publishing and keeping unsaved text on screen when a session expires.
 
 ## Toolkit
 
@@ -115,10 +119,10 @@ A personal technical journal using NestJS, Next.js, TypeScript and PostgreSQL. T
   <summary><strong>Full Details</strong></summary>
   <br />
 
-  - **Backend:** C#, .NET, NestJS, REST APIs, SignalR
+  - **Backend:** C#, ASP.NET Core, Entity Framework, NestJS, TypeORM, REST APIs, SignalR
   - **Frontend:** React, TypeScript, Next.js, Tailwind CSS, Redux Toolkit
-  - **Data:** MySQL, PostgreSQL, SQL Server, Redis
-  - **Delivery / Hosting:** Docker, GitHub, GitLab, GitHub Actions, Render, Railway, Resend, Figma
+  - **Data:** MySQL, PostgreSQL, SQL Server, Oracle, Redis
+  - **Testing and delivery:** Playwright, API integration tests, Git, Docker, GitHub Actions, GitLab, Render, Railway
 </details>
 
 <p align="center">
